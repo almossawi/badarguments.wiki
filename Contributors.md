@@ -1,0 +1,39 @@
+_Bad Arguments_ has been read by nearly 2 million visitors since its release in July 2013. Here are all the volunteers to whom the project owes a lot of its success.
+
+### Edits and corrections
+* Ed Brandon
+* Laura Hellings
+* Neil Montgomery
+* Shana Eddy
+* Pascal Rastoul
+* Cristina Vega
+* Preeti Sar
+
+### Translations
+* María Corchero (Spanish)
+* Diogo Lindner (Brazilian Portuguese)
+* Sadiq Alnemer (Arabic)
+* Anton Stark (Portuguese)
+* Peng Liang (Simplified Chinese)
+* Mikko Muilu (Finnish)
+* Harri Heikkilä (Finnish)
+* Timo Ylimäki (Finnish)
+* Marja Oilinki (Finnish)
+* Tere Sammallahti (Finnish)
+* Lauri Palsa (Finnish)
+* Filip Klinovský (Slovak)
+* Rafael Ketsetsides (Greek)
+* Noam Hadar (Hebrew)
+* Assaf Linial (Hebrew)
+
+### Other contributors
+
+Other contributors and partners to whom I am grateful:
+* Alejandro Giraldo
+* Karen Giangreco
+* Fraser Knight
+* James Gillies
+* Shashi Martynova
+* Massimo Redaelli
+
+The print edition has sold tens of thousands of copies in English and is available in five other languages. That would not have happened were it not for the passion and enthusiasm of Karen Giangreco and her colleagues at Experiment Books.
