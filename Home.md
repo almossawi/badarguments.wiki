@@ -2,3 +2,7 @@ This wiki will contain documentation for the project, as of October 2015, which 
 
 * [Contributors](contributors)
 * How to contribute
+
+## License
+
+The __Bad Arguments__ code is shared under the terms of the [Creative Commons BY-NC License v2.0](https://creativecommons.org/licenses/by-nc/2.0/).
