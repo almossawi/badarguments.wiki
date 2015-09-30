@@ -26,7 +26,7 @@ _Bad Arguments_ has been read by nearly 2 million visitors since its release in 
 * Noam Hadar (Hebrew)
 * Assaf Linial (Hebrew)
 
-### Other contributors
+### Other contributors and partners
 
 Other contributors and partners to whom I am grateful:
 * Alejandro Giraldo
