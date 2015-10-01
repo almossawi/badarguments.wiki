@@ -35,3 +35,5 @@ Other contributors and partners to whom I am grateful:
 * James Gillies
 
 The print edition has sold tens of thousands of copies in English and is available in five other languages. That would not have happened were it not for the enthusiasm of Karen Giangreco and her colleagues at Experiment Books.
+
+To learn more about the project, see [this](https://github.com/almossawi/badarguments) and [this](https://bookofbadarguments.com/thebook/).
