@@ -33,7 +33,5 @@ Other contributors and partners to whom I am grateful:
 * Karen Giangreco
 * Fraser Knight
 * James Gillies
-* Shashi Martynova
-* Massimo Redaelli
 
-The print edition has sold tens of thousands of copies in English and is available in five other languages. That would not have happened were it not for the passion and enthusiasm of Karen Giangreco and her colleagues at Experiment Books.
+The print edition has sold tens of thousands of copies in English and is available in five other languages. That would not have happened were it not for the enthusiasm of Karen Giangreco and her colleagues at Experiment Books.
