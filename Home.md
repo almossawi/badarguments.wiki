@@ -18,7 +18,7 @@ I'll be rolling out the updated design and code to all the translations over the
 * [Brazilian Portuguese (Diogo Lindner)](https://github.com/almossawi/badarguments/tree/master/pt-br)
 * [Arabic (Sadiq Alnemer)](https://github.com/almossawi/badarguments/tree/master/ar)
 * [Portuguese (Anton Stark)](https://github.com/almossawi/badarguments/tree/master/pt)
-* Simplified Chinese (Peng Liang)
+* [Simplified Chinese (Peng Liang)](https://github.com/almossawi/badarguments/tree/master/zh-cn)
 * [Finnish (Mikko Muilu, Harri Heikkilä, Timo Ylimäki, Marja Oilinki, Tere Sammallahti, Lauri Palsa)](https://github.com/almossawi/badarguments/tree/master/fi)
 * [Slovak (Filip Klinovský)](https://github.com/almossawi/badarguments/tree/master/sk)
 * Greek (Rafael Ketsetsides)
