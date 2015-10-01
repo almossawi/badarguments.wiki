@@ -16,13 +16,13 @@ I'll be rolling out the updated design and code to all the translations over the
 
 * Spanish (María Corchero)
 * Brazilian Portuguese (Diogo Lindner)
-* [Arabic (Sadiq Alnemer)](ar)
+* [Arabic (Sadiq Alnemer)](https://github.com/almossawi/badarguments/tree/master/ar)
 * Portuguese (Anton Stark)
 * Simplified Chinese (Peng Liang)
 * Finnish (Mikko Muilu, Harri Heikkilä, Timo Ylimäki, Marja Oilinki, Tere Sammallahti, Lauri Palsa)
 * Slovak (Filip Klinovský)
 * Greek (Rafael Ketsetsides)
-* [Hebrew (Noam Hadar, Assaf Linial)](he)
+* [Hebrew (Noam Hadar, Assaf Linial)](https://github.com/almossawi/badarguments/tree/master/he)
 
 ### Related links
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
