@@ -14,7 +14,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 
 I'll be rolling out the updated design and code to all the translations over the coming few days.
 
-* Spanish (María Corchero)
+* [Spanish (María Corchero)](https://github.com/almossawi/badarguments/tree/master/es)
 * Brazilian Portuguese (Diogo Lindner)
 * [Arabic (Sadiq Alnemer)](https://github.com/almossawi/badarguments/tree/master/ar)
 * Portuguese (Anton Stark)
