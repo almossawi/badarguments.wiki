@@ -1,6 +1,6 @@
 # An Illustrated Book of Bad Arguments
 
-_Bad Arguments_ has been read by nearly two million visitors since its release in July 2013. This repository will contain the code and documentation for the project, as of October 2015, which coincides with the first major update to the website since its release on July 2013. This update cleans up the code and makes it mobile-friendly.
+_Bad Arguments_ has been read by nearly two million visitors since its release in July 2013. This repository contains the code and documentation for the project, as of October 2015, which coincides with the first major update to the website since its release. This update cleans up the code and makes it mobile-friendly.
 
 ### How to contribute
 
@@ -21,8 +21,8 @@ I'll be rolling out the updated design and code to all the translations over the
 * [Simplified Chinese (Peng Liang)](https://github.com/almossawi/badarguments/tree/master/zh-cn)
 * [Finnish (Mikko Muilu, Harri Heikkilä, Timo Ylimäki, Marja Oilinki, Tere Sammallahti, Lauri Palsa)](https://github.com/almossawi/badarguments/tree/master/fi)
 * [Slovak (Filip Klinovský)](https://github.com/almossawi/badarguments/tree/master/sk)
-* Greek (Rafael Ketsetsides)
 * [Hebrew (Noam Hadar, Assaf Linial)](https://github.com/almossawi/badarguments/tree/master/he)
+* [Greek (Rafael Ketsetsides)](https://github.com/almossawi/badarguments/tree/master/gr) [work-in-progress]
 
 ### Related links
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
