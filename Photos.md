@@ -37,8 +37,5 @@ Aamulehti - July 2015 - Finland
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/foyles.jpg)
 First edition at Foyles - 2014 - London, England
 
-![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/blackwell-oxford.jpg)
-Blackwell's Bookshop - 2014 - Oxford, England - Scribe UK
-
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/pallets.jpg)
 Three pallets of the first edition en route to Amazon's warehouses - December 2013
