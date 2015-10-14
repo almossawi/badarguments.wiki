@@ -20,11 +20,15 @@ Strand Bookstore - January 2015 - New York City - Karen Giangreco
 Book Expo America - June 2014 - New York City - Karen Giangreco
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/scribe-uk.jpg)
-Scribe Books - December 2014 - London, England - twitter.com/ScribeUKbooks
+Scribe Books - December 2014 - London, England - Scribe UK Books
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_0613_r.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2621.JPG)
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/italian.JPG)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/slovak-citadella.JPG)
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/dubai-mall.JPG)
+Dubai Mall
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_1260_r.jpg)
 Aamulehti - July 2015 - Finland
