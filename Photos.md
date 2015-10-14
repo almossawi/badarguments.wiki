@@ -19,6 +19,9 @@ Strand Bookstore - January 2015 - New York City - Karen Giangreco
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/bookexpoamerica.jpg)
 Book Expo America - June 2014 - New York City - Karen Giangreco
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/scribe-uk.jpg)
+Scribe Books - December 2014 - London, England - twitter.com/ScribeUKbooks
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_0613_r.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2621.JPG)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/slovak-citadella.JPG)
@@ -31,8 +34,11 @@ Aamulehti - July 2015 - Finland
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/bea-in-the-mailbag.png) 
 
-![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/pallets.jpg)
-Three pallets of the first edition en route to Amazon's warehouses - December 2013
-
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/foyles.jpg)
 First edition at Foyles - 2014 - London, England
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/blackwell-oxford.jpg)
+Blackwell's Bookshop - 2014 - Oxford, England - Scribe UK
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/pallets.jpg)
+Three pallets of the first edition en route to Amazon's warehouses - December 2013
