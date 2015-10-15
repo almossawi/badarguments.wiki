@@ -39,7 +39,7 @@ Scribe Books - December 2014 - London, England - [@ScribeUKBooks](https://twitte
 Powell's Books - 2015 - Portland, Oregon
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/dubai-mall.JPG)
-Dubai Mall - 2015 - Dubai
+The Dubai Mall - 2015 - Dubai
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_7695.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_7697.jpg)
