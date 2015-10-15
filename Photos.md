@@ -22,6 +22,9 @@ Strand Bookstore - January 2015 - New York City - Karen Giangreco
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/bookexpoamerica.jpg)
 Book Expo America - June 2014 - New York City - Karen Giangreco
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/books-inc-bestseller.jpg)
+Books Inc - March 2015 - Berkeley, California - [@booksincberk](https://twitter.com/booksincberk)
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/scribe-uk.jpg)
 Scribe Books - December 2014 - London, England - [@ScribeUKBooks](https://twitter.com/ScribeUKbooks)
 
