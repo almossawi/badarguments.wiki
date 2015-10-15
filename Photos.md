@@ -39,7 +39,7 @@ Scribe Books - December 2014 - London, England - [@ScribeUKBooks](https://twitte
 Powell's Books - 2015 - Portland, Oregon
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/dubai-mall.JPG)
-Dubai Mall
+Dubai Mall - 2015 - Dubai
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_7695.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_7697.jpg)
@@ -57,10 +57,10 @@ Aamulehti - July 2015 - Finland
 It was a lot of fun sending copies of the first edition to readers - 2014 - USPS Rincon Center, San Francisco, California
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2879.jpg)
-Book Passage weren't sure about stocking the book, since it was self-published back in 2014, but they took a chance on it (thanks, Amanda!) - 2014 - San Francisco, California
+Book Passage wasn't sure about stocking the first edition, which was self-published, but they took a chance on it (thanks, Amanda!) - 2014 - San Francisco, California
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/foyles.jpg)
 Foyles was the first store to stock the book (thanks, Fraser!) - 2014 - London, England
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/pallets.jpg)
-Back in 2013, I wrote to a few agents and publishers, but no one was on board with the idea of printing the book. So I got 4,000 copies printed in China and sold them through Amazon and through bookshops in the US, UK and Australia on consignment. Two weeks after the first edition went on sale, I signed a deal with Experiment Books in New York City and we've sold tens of thousands of copies since! These are the three pallets of the first edition in November 2013 en route to Amazon's warehouses.
+Back in 2013, I wrote to a few agents and publishers, but no one was on board with the idea of printing the book. So I got 4,000 copies printed in China and sold them through Amazon and through bookshops in the US, UK and Australia on consignment. Two weeks after the first edition went on sale, I signed a deal with Experiment Books in New York City and we've sold tens of thousands of copies since. These are the three pallets of the first edition in November 2013 en route to Amazon's warehouses.
