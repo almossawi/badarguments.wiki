@@ -56,11 +56,11 @@ Aamulehti - July 2015 - Finland
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2882.jpg)
 It was a lot of fun sending copies of the first edition to readers - 2014 - USPS Rincon Center, San Francisco, California
 
-![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2879.jpg)
-Book Passage wasn't sure about stocking the first edition, which was self-published, but they took a chance on it (thanks, Amanda!) - 2014 - San Francisco, California
-
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/foyles.jpg)
 Foyles was the first store to stock the book (thanks, Fraser!) - 2014 - London, England
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2879.jpg)
+Book Passage was the first store in San Francisco to stock the book (thanks, Amanda!) - 2014 - San Francisco, California
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/pallets.jpg)
 Back in 2013, I wrote to a few agents and publishers, but no one was on board with the idea of printing the book. So I got 4,000 copies printed in China and sold them through Amazon and through bookshops in the US, UK and Australia on consignment. Two weeks after the first edition went on sale, I signed a deal with Experiment Books in New York City and we've sold tens of thousands of copies since. These are the three pallets of the first edition in November 2013 en route to Amazon's warehouses.
