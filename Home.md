@@ -10,7 +10,7 @@ Alternatively, you may wish to download the code for an existing translation, mo
 
 You are welcome to suggest corrections or submit suggestions by opening an issue or by submitting a Pull Request using the controls on the right-hand side of this page.
 
-### Existing translations
+### Translations
 
 I'll be rolling out the updated design and code to all the translations over the coming few days.
 
