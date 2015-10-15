@@ -24,10 +24,9 @@ I'll be rolling out the updated design and code to all the translations over the
 * [Hebrew (Noam Hadar, Assaf Linial)](https://github.com/almossawi/badarguments/tree/master/he)
 * [Greek (Rafael Ketsetsides)](https://github.com/almossawi/badarguments/tree/master/gr) [work-in-progress]
 
-### Related links
+### Related material
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
 * [Photos of _Bad Arguments_ in the real world](https://github.com/almossawi/badarguments/wiki/Photos)
-* Derivative works
 * [Talk: Open-Sourcing the Creative Process](http://almossawi.com/open-sourcing-the-creative-process/)
 
 ### In the press
