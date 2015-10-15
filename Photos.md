@@ -31,6 +31,10 @@ Scribe Books - December 2014 - London, England - [@ScribeUKBooks](https://twitte
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/russian.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/slovak-citadella.JPG)
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/powells-1.JPG)
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/powells-2.JPG)
+Powell's Books - 2015 - Portland, Oregon
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/dubai-mall.JPG)
 Dubai Mall
 
