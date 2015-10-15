@@ -1,4 +1,4 @@
-These are some photos of the book in the real world. Feel free to add your own.
+These are some photos of the book in the real world. I've added some commentary underneath some of them. Feel free to add your photos by editing this page.
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_9213.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_9170.jpg)
@@ -13,6 +13,9 @@ Books Inc - September 2015 - Berkeley, California - Matthew Lore
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/orange-chair.jpg)
 The Orange Chair - 2015 - http://orangechairadventures.com
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/mit-coop.jpg)
+MIT Coop - 2015 - Cambridge, Massachusetts - Lois Slavin
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IBBA.Strand-basement.12232014.resized.jpg)
 Strand Bookstore - January 2015 - New York City - Karen Giangreco
 
@@ -20,15 +23,20 @@ Strand Bookstore - January 2015 - New York City - Karen Giangreco
 Book Expo America - June 2014 - New York City - Karen Giangreco
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/scribe-uk.jpg)
-Scribe Books - December 2014 - London, England - Scribe UK Books
+Scribe Books - December 2014 - London, England - [@ScribeUKBooks](https://twitter.com/ScribeUKbooks)
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_0613_r.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2621.JPG)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/italian.JPG)
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/russian.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/slovak-citadella.JPG)
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/dubai-mall.JPG)
 Dubai Mall
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_7695.jpg)
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_7697.jpg)
+Alexander Books - 2015 - San Francisco, California
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_1260_r.jpg)
 Aamulehti - July 2015 - Finland
@@ -38,8 +46,14 @@ Aamulehti - July 2015 - Finland
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/bea-in-the-mailbag.png) 
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2882.jpg)
+It was a lot of fun sending copies of the first edition to readers - 2014 - USPS Rincon Center, San Francisco, California
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2879.jpg)
+Book Passage weren't sure about stocking the book, since it was self-published back in 2014, but they took a chance on it (thanks, Amanda!) - 2014 - San Francisco, California
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/foyles.jpg)
-First edition at Foyles - 2014 - London, England
+Foyles was the first store to stock the book (thanks, Fraser!) - 2014 - London, England
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/pallets.jpg)
-Three pallets of the first edition en route to Amazon's warehouses - December 2013
+Back in 2013, I wrote to a few agents and publishers, but no one was on board with the idea of printing the book. So I got 4,000 copies printed in China and sold them through Amazon and through bookshops in the US, UK and Australia on consignment. Two weeks after the first edition went on sale, I signed a deal with Experiment Books in New York City and we've sold tens of thousands of copies since! These are the three pallets of the first edition in December 2013 en route to Amazon's warehouses.
