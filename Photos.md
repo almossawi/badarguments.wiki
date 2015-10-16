@@ -1,4 +1,4 @@
-These are some photos of the book in the real world. I've added some commentary underneath some of them. Feel free to add your photos by editing this page.
+Here are a few photos of the book in the real world. I've added commentary underneath some of them. Feel free to add your photos by editing this page.
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_9213.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_9170.jpg)
