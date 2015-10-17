@@ -48,6 +48,9 @@ Alexander Book Company - 2015 - San Francisco, California
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_1260_r.jpg)
 Aamulehti - July 2015 - Finland
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_1260_r.jpg)
+Google - August 2015 - San Francisco, California - Ray Tarara
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/techcrunch.png)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/boing-boing.png)
 
