@@ -9,6 +9,7 @@ _Bad Arguments_ has been read by nearly 2 million visitors since its release in 
 * Cristina Vega
 * Preeti Sar
 * P.R. Hammar
+* Gervásio Júnior
 
 ### Translations
 * María Corchero (Spanish)
