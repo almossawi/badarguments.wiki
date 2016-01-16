@@ -4,7 +4,7 @@ Here are a few photos of the book in the real world. I've added commentary under
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_9170.jpg)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/ALI_0129.jpg)
 
-![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/books-inc-berkeley2.jpg)
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/atencio-mit-coop-2016-01-15.jpg)
 MIT Coop - January 2016 - Cambridge, Massachusetts - Charles Atencio
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/books-inc-berkeley1.jpg)
