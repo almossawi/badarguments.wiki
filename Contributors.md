@@ -32,6 +32,7 @@ _Bad Arguments_ has been read by nearly 2 million visitors since its release in 
 
 Other contributors and partners to whom I am grateful:
 * Alejandro Giraldo
+* [Steve Hunn](http://pixelbraingames.com/) for developing the iOS and Android apps of the book
 * Karen Giangreco
 * Fraser Knight
 * James Gillies
