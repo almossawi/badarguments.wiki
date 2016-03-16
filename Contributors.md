@@ -1,4 +1,4 @@
-_Bad Arguments_ has been read by nearly 2 million visitors since its release in July 2013. Here are all the volunteers to whom the project owes a lot of its success.
+_Bad Arguments_ has been read by over 2 million visitors since its release in July 2013. Here are all the volunteers to whom the project owes a lot of its success.
 
 ### Edits and corrections
 * Ed Brandon
