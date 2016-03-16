@@ -27,6 +27,7 @@ _Bad Arguments_ has been read by nearly 2 million visitors since its release in 
 * Rafael Ketsetsides (Greek)
 * Noam Hadar (Hebrew)
 * Assaf Linial (Hebrew)
+* Jaromír Matýšek (Czech)
 
 ### Apps
 * [Steve Hunn](http://pixelbraingames.com/) for developing the iOS and Android apps of the book
