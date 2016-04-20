@@ -29,6 +29,8 @@ _Bad Arguments_ has been read by over 2 million visitors since its release in Ju
 * Noam Hadar (Hebrew)
 * Assaf Linial (Hebrew)
 * Jaromír Matýšek (Czech)
+* Karina Djokova (Bulgarian)
+* Violeta Kunovska (Bulgarian)
 
 ### Apps
 * [Steve Hunn](http://pixelbraingames.com/) for developing the iOS and Android apps of the book
