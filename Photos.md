@@ -22,6 +22,9 @@ MIT Coop - 2015 - Cambridge, Massachusetts - Lois Slavin
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IBBA.Strand-basement.12232014.resized.jpg)
 Strand Bookstore - January 2015 - New York City - Karen Giangreco
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/the-tate-london-2016-05-31.jpg)
+Tate - May 2016 - London - Alejandro Giraldo
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/bookexpoamerica.jpg)
 Book Expo America - June 2014 - New York City - Karen Giangreco
 
