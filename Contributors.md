@@ -11,6 +11,7 @@ _Bad Arguments_ has been read by over 2 million visitors since its release in Ju
 * P.R. Hammar
 * Gervásio Júnior
 * Bohumír Zámečník
+* @njkeng
 
 ### Translations
 * María Corchero (Spanish)
