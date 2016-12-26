@@ -57,6 +57,8 @@ Aamulehti - July 2015 - Finland
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/highres_441345941.jpeg)
 Google - August 2015 - San Francisco, California - Ray Tarara
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/emma-rae.png)
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/techcrunch.png)
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/boing-boing.png)
 
@@ -73,6 +75,10 @@ Foyles was the first store to stock the book (thanks, Fraser!) - 2014 - London, 
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2879.jpg)
 Book Passage was the first store in San Francisco to stock the book (thanks, Amanda!) - 2014 - San Francisco, California
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/russian-dodo.jpg)
+
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/book-club.png)
 
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/pallets.jpg)
 Back in 2013, I wrote to a few agents and publishers, but no one was on board with the idea of printing the book. So I got 4,000 copies printed in China and sold them through Amazon and through bookshops in the US, UK and Australia on consignment. Two weeks after the first edition went on sale, I signed a deal with Experiment Books in New York City and we've sold tens of thousands of copies since. These are the three pallets that got shipped to Amazon's warehouses in November 2013.
