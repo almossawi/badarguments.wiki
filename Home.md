@@ -51,6 +51,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [How to argue, with others and yourself; Andreessen Horowitz Weekend Newsletter](http://us7.campaign-archive2.com/?u=35c671b34bb404149166bf755&id=278fbd99ab)
 * [Shelf Awareness starred review](http://www.shelf-awareness.com/readers-issue.html?issue=326#m5772)
 * [The Booklist Reader review](http://www.booklistreader.com/2016/07/29/bookends-childrens-literature/bad-arguments-learning-the-lost-art-of-making-sense/)
+* [‘An Illustrated Book of Bad Arguments': Dispatching the dumb, one funny animal at a time](http://dangerousminds.net/comments/an_illustrated_book_of_bad_arguments_dispatching_the_dumb_one_funny_animal)
 
 ## License
 
