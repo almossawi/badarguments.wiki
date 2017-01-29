@@ -22,6 +22,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [Hebrew (Noam Hadar, Assaf Linial)](https://github.com/almossawi/badarguments/tree/master/he)
 * [Greek (Rafael Ketsetsides)](https://github.com/almossawi/badarguments/tree/master/gr) [work-in-progress]
 * [Bulgarian (Carrie Djokova, Violeta Kunovska)](https://github.com/almossawi/badarguments/tree/master/bg)
+* [French (Alcide Leon)](https://github.com/almossawi/badarguments/tree/master/fr)
 
 ## Related material
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
