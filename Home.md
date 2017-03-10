@@ -23,6 +23,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [Greek (Rafael Ketsetsides)](https://github.com/almossawi/badarguments/tree/master/gr) [work-in-progress]
 * [Bulgarian (Carrie Djokova, Violeta Kunovska)](https://github.com/almossawi/badarguments/tree/master/bg)
 * [French (Alcide Leon)](https://github.com/almossawi/badarguments/tree/master/fr)
+* [Japanese (Masahito Nangaku)](https://github.com/almossawi/badarguments/tree/master/jp)
 
 ## Related material
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
