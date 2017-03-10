@@ -33,6 +33,7 @@ _Bad Arguments_ has been read by over 2 million visitors since its release in Ju
 * Karina Djokova (Bulgarian)
 * Violeta Kunovska (Bulgarian)
 * Alcide Leon (French)
+* Masahito Nangaku (Japanese)
 
 ### Apps
 * [Steve Hunn](http://pixelbraingames.com/) for developing the iOS and Android apps of the book
