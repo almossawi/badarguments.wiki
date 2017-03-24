@@ -67,6 +67,9 @@ Google - August 2015 - San Francisco, California - Ray Tarara
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/jan-2-2016-orig.jpg)
 January 2016 - [@julian_west](https://twitter.com/julian_west)
 
+![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/toronto.jpg)
+Ben McNally Books - March 2017 - Toronto - Saptarshi Guha
+
 ![](https://dl.dropboxusercontent.com/u/20109708/bad-arguments-images/IMG_2882.jpg)
 It was a lot of fun sending copies of the first edition to readers - 2014 - USPS Rincon Center, San Francisco, California
 
