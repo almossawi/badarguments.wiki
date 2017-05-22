@@ -34,6 +34,8 @@ _Bad Arguments_ has been read by 2.5 million visitors since its release in July 
 * Violeta Kunovska (Bulgarian)
 * Alcide Leon (French)
 * Masahito Nangaku (Japanese)
+* Claudia Aden (German)
+* Ian Erik Stewart (German)
 
 ### Apps
 * [Steve Hunn](http://pixelbraingames.com/) for developing the iOS and Android apps of the book
