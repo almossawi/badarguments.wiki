@@ -24,6 +24,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [Bulgarian (Carrie Djokova, Violeta Kunovska)](https://github.com/almossawi/badarguments/tree/master/bg)
 * [French (Alcide Leon)](https://github.com/almossawi/badarguments/tree/master/fr)
 * [Japanese (Masahito Nangaku)](https://github.com/almossawi/badarguments/tree/master/jp)
+* [German (Claudia Aden, Ian Erik Stewart)](https://github.com/almossawi/badarguments/tree/master/de)
 
 ## Related material
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
