@@ -25,6 +25,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [French (Alcide Leon)](https://github.com/almossawi/badarguments/tree/master/fr)
 * [Japanese (Masahito Nangaku)](https://github.com/almossawi/badarguments/tree/master/jp)
 * [German (Claudia Aden, Ian Erik Stewart)](https://github.com/almossawi/badarguments/tree/master/de)
+* [Russian (Alexander Maslov, Shashi Martynova)](https://github.com/almossawi/badarguments/tree/master/ru)
 
 ## Related material
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
