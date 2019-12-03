@@ -26,6 +26,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [Japanese (Masahito Nangaku)](https://github.com/almossawi/badarguments/tree/master/jp)
 * [German (Claudia Aden, Ian Erik Stewart)](https://github.com/almossawi/badarguments/tree/master/de)
 * [Russian (Alexander Maslov, Shashi Martynova)](https://github.com/almossawi/badarguments/tree/master/ru)
+* [Slovenian (Zofijini, with an afterword by Boris Vezjak)](http://zofijini.net/ilustrirana-knjiga-slabih-argumentov/)
 
 ## Related material
 * [List of contributors](https://github.com/almossawi/badarguments/wiki/Contributors)
@@ -33,6 +34,9 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [Talk: Open-Sourcing the Creative Process](http://almossawi.com/open-sourcing-the-creative-process/)
 
 ## In the press
+* [How to be a human lie detector of fake news, according to the latest science, CNN.com](https://www.cnn.com/2019/09/16/health/human-lie-detector-fake-news-wellness/index.html)
+* [Summer Reading For The College-Bound, NPR](https://www.npr.org/sections/ed/2017/06/30/534458892/the-books-college-kids-are-reading-this-summer)
+* [Teaching children about logical arguments, yle.fi](https://yle.fi/uutiset/3-10994266)
 * [In the Mailbag: BEA 2015 Edition, Book Riot](https://www.youtube.com/watch?v=hvindvG0AbA#t=7m53s)
 * [San Diego Book Review](http://www.sandiegobookreview.com/an-illustrated-book-of-bad-arguments/)
 * [Hones Of Contention, The Common Reader](http://commonreader.wustl.edu/c/hones-of-contention/)
