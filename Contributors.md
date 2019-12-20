@@ -38,6 +38,8 @@ _Bad Arguments_ has been read by 2.5 million visitors since its release in July 
 * Ian Erik Stewart (German)
 * Alexander Maslov (Russian)
 * Shashi Martynova (Russian)
+* Viktorija Aleksovska (Slovenian)
+* Eva Rosič (Slovenian)
 
 ### Apps
 * [Steve Hunn](http://pixelbraingames.com/) for developing the iOS and Android apps of the book
