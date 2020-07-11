@@ -34,6 +34,7 @@ You are welcome to suggest corrections or submit suggestions by opening an issue
 * [Talk: Open-Sourcing the Creative Process](http://almossawi.com/open-sourcing-the-creative-process/)
 
 ## In the press
+* [Why smart people believe coronavirus myths, BBC.com](https://www.bbc.com/future/article/20200406-why-smart-people-believe-coronavirus-myths)
 * [How to be a human lie detector of fake news, according to the latest science, CNN.com](https://www.cnn.com/2019/09/16/health/human-lie-detector-fake-news-wellness/index.html)
 * [Summer Reading For The College-Bound, NPR](https://www.npr.org/sections/ed/2017/06/30/534458892/the-books-college-kids-are-reading-this-summer)
 * [Teaching children about logical arguments, yle.fi](https://yle.fi/uutiset/3-10994266)
